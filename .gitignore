@@ -1,0 +1,39 @@
+# Python & Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# SQLite runtime database & WAL files
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+*.sqlite
+*.sqlite3
+
+# AgentDojo raw trace artifacts (keep summary reports)
+backend/benchmarks/results/traces/
+
+# Frontend (Node / Vite)
+node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
